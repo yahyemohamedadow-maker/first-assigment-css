@@ -1,0 +1,21 @@
+body{
+    background-color: aquamarine;
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+ font-style: italic;
+ color: black;
+ font-weight: bold;
+
+}
+ol{
+    background-color: blueviolet;
+}
+nav{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: normal;
+}
+ul{
+    background-color: burlywood;
+}
